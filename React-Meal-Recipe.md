@@ -3,8 +3,8 @@
 In this ReactJS APP we display a category of meals with variety of selections and recipe for each food.
 
 ### Application Structure 
-In this app We have : 
- - Containers - Wraps the components and are included in the `<APP/>` Root. 
+In this app We have below folders/structure: 
+ - Containers - Wraps the components and are rendered in the `<APP/>` Root. 
  - Components - Consist components which are responsible to receive data and display the screens.
  - Utils - Functionalities are included in this folder
  - API - For connecting to APIs , we have three API calls. 

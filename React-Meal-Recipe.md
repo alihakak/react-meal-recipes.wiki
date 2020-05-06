@@ -24,7 +24,7 @@ In this app We have below folders/structure:
 
 ## Visuals 
 
- ### Home Page
+ ### Categories 
 
  - Displays list of foods category: 
 
@@ -32,13 +32,13 @@ In this app We have below folders/structure:
 
 
 
-### Meals Page
+### Categories | Meals
 
  - Displays list of meals in each category
 
 ![Category Page](http://digicode.ca/meal-recipe/wikiImages/categoryPage.png)
 
-### Meal Recipe 
+### Meal | Recipe
 
  - Displays the instructions, video and ingredients to prepare the meal
 

@@ -1,6 +1,6 @@
 **Welcome to the react-meal-recipes wiki!**
 
-This ReactJS APwe display a category of Meals with variety of selections and recipe for each food.
+In this ReactJS APP we display a category of meals with variety of selections and recipe for each food.
 
 ### Application Structure 
 In this app We have : 

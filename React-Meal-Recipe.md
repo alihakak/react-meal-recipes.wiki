@@ -3,14 +3,21 @@
 In this React JS app we display a category of Meals with variety of selections and recipe for each food.
 
 ### Application Structure 
-We have 
+In this app We have : 
  - Containers - Wraps the components and are included in the `<APP/>` Root. 
- - Components - Consist of the actual components these components receive data and display the screen.
+ - Components - Consist components which are responsible to receive data and display the screens.
  - Utils - Functionalities are included in this folder
  - API - For connecting to APIs , we have three API calls. 
+ - Resources - Supposed to have strings for each element. _there are still some in line strings which should be moved to the resources file._
 
-### Screens 
+### Pages (Paths)
 
  - Home page - Category List is the entry point to the application, on the home page we show the Food Categories. 
  - Category Page - List of the meals will show up here.
  - Recipe Page - Meal Recipe with Video and instructions. 
+
+### Notes
+
+ 1. Component structure has capacity for improvement to break down and extract more reusable components.
+ 2. For each section there are a few test methods written 
+ 3. Some Videos do not load from YouTube. 

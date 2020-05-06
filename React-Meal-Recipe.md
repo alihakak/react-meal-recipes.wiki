@@ -32,7 +32,7 @@ In this app We have below folders/structure:
 
 
 
-### Categories | Meals
+### Category | Meals
 
  - Displays list of meals in each category
 

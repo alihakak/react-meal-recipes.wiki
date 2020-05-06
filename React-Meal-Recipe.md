@@ -15,7 +15,7 @@ In this app We have below folders/structure:
  - Home page - Category List is the entry point to the application, on the home page we show the Food Categories. 
  - Category Page - List of the meals will show up here.
  - Recipe Page - Meal Recipe with Video and instructions. 
-
+ - Navigation is same colour as the previous page was: eg. Categories | Breakfast , Categories hover is purple.
 ### Notes
 
  1. Component structure has capacity for improvement to break down and extract more reusable components.

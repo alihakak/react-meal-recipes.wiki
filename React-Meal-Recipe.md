@@ -21,3 +21,23 @@ In this app We have :
  1. Component structure has capacity for improvement to break down and extract more reusable components.
  2. For each section there are a few test methods written 
  3. Some Videos do not load from YouTube. 
+
+### Visuals 
+
+ #### Home Page
+
+ - Displays list of foods category: 
+
+ ![Main Page](http://digicode.ca/meal-recipe/wikiImages/mainPage.png)
+
+#### Meals Page
+
+ - Displays list of meals in each category
+
+![Category Page](http://digicode.ca/meal-recipe/wikiImages/categoryPage.png)
+
+#### Meal Recipe 
+
+ - Displays the instructions, video and ingredients to prepare the meal
+
+ ![Recipe Page](http://digicode.ca/meal-recipe/wikiImages/recipePage.png)

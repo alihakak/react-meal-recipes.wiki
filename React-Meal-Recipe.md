@@ -20,7 +20,7 @@ In this app We have below folders/structure:
 
  1. Component structure has capacity for improvement to break down and extract more reusable components.
  2. For each section there are a few test methods written 
- 3. Some Videos do not load from YouTube on localhost , also there are some warnings related to it. 
+ 3. Some Videos do not load from YouTube on localhost, console warnings are related. 
 
 ## Visuals 
 
